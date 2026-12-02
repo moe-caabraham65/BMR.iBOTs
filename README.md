@@ -3,3 +3,21 @@
 # BMR.iBOTs
 
 This repository is for intelligent robotic training
+
+[Installing Ubunmtu 26.04](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/1.%20Installing%20Ubuntu%2026.md)
+
+[Installing Ardupilot and MAV Proxy](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/1.%20Installing%20Ubuntu%2026.md)
+
+[Installing QGroundControl](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/3.%20Installing%20QGroundControl.md)
+
+[Installing Gazebo and Ardupilot Plugin](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/4.%20Installing%20Gazebo%20and%20ArduPilot%20Plugin%20(Ubuntu%2026.md))
+
+[Installing ROS2 and Colcon Workspace](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/5.%20Install%20ROS%202%20and%20Setup%20Colcon%20Workspace.md)
+
+[Introduction to ROS2 Tools for Drone Development](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/6.%20Introduction%20to%20ROS%20and%20ROS%20Tools%20for%20Drone%20Development.md)
+
+[Waypoint Navigation with Python](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/7.%20Waypoint%20Navigation.md)
+
+[Arducopter Params and MAV Proxy Commands](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/8.%20Arducopter%20Params%20and%20MAVProxy%20Commands.md)
+
+
