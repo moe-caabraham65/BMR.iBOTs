@@ -2,7 +2,7 @@
 
 # BMR.iBOTs
 
-This repository is for intelligent robotic training
+This repository is for Intelligent Robotics training
 
 [Installing Ubunmtu 26.04](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/1.%20Installing%20Ubuntu%2026.md)
 
