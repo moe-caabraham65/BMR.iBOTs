@@ -20,4 +20,4 @@
 
 [Arducopter Params and MAV Proxy Commands](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/8.%20Arducopter%20Params%20and%20MAVProxy%20Commands.md)
 
-
+[Introduction to Gazebo Modeling](https://github.com/moe-caabraham65/BMR.iBOTs/blob/main/Docs/9.%20Introduction%20to%20Gazebo%20World%20Modeling.md)
